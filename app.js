@@ -20,8 +20,8 @@
   let units  = localStorage.getItem(S.units) || 'metric';
   const DEFAULT_API_KEY = 'c2073cefede01ea1690fd3395efeb9fe';
   
-  let apiKey = localStorage.getItem(S.key) || DEFAULT_API_KEY;
-  if (!apiKey) localStorage.setItem(S.key, apiKey);
+  let apiKey = DEFAULT_API_KEY;
+  localStorage.setItem(S.key, apiKey);
   
   let favs   = JSON.parse(localStorage.getItem(S.favs) || '[]');
 
