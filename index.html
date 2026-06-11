@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ForecastAI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="sky-canvas"></canvas>
+
+<div class="page-wrap">
+
+  <nav>
+    <div class="brand">Forecast<span class="dot">AI</span></div>
+    <div class="live-clock" id="live-clock">🕐 <span class="clock-time" id="clock-time">--:-- --</span></div>
+    <div class="nav-right">
+      <div class="search-wrap">
+        <label for="city-input" class="sr-only">City name</label>
+        <input type="text" id="city-input" class="search-input" placeholder="Search city…" autocomplete="off">
+        <button id="search-btn" class="btn btn-primary">Search</button>
+      </div>
+      <button id="geo-btn" class="btn btn-ghost">📍 My location</button>
+      <button id="unit-toggle" class="btn btn-ghost" aria-pressed="false">°C / °F</button>
+    </div>
+  </nav>
+
+  <div class="favorites" id="favorites"></div>
+
+  <div class="api-bar" id="api-key-bar">
+    <span>🔑 <strong>API key required.</strong> Get yours free at <a href="https://openweathermap.org/api" target="_blank" rel="noopener">openweathermap.org/api</a></span>
+    <input type="text" id="api-key-input" placeholder="Paste your OpenWeatherMap API key…">
+    <button id="save-key-btn" class="btn btn-primary" style="flex-shrink:0">Save key</button>
+  </div>
+
+  <main id="main" aria-live="polite">
+    <div class="status">🌤️ Search for a city or use your location to get started.</div>
+  </main>
+
+  <footer>
+    Built by <a href="https://rishabhsinghportfolio2.vercel.app/" target="_blank" rel="noopener">Rishabh Singh</a> &middot; Full Stack Developer &amp; Designer
+  </footer>
+</div>
+
+<script src="app.js"></script>
+<script src="helpers.js"></script>
+<script src="sky.js"></script>
+</body>
+</html>
